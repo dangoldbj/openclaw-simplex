@@ -1,6 +1,6 @@
 import type { ChannelAccountSnapshot } from "openclaw/plugin-sdk/channel-contract";
 import type { OpenClawConfig } from "openclaw/plugin-sdk/channel-core";
-import { createChannelInboundEnvelopeBuilder } from "openclaw/plugin-sdk/channel-inbound";
+import { createChannelInboundEnvelopeBuilderAsync } from "openclaw/plugin-sdk/channel-inbound";
 import type { RuntimeEnv } from "openclaw/plugin-sdk/runtime-env";
 import { resolveSimplexReplyToMode } from "../../config/accounts.js";
 import { SIMPLEX_CHANNEL_ID } from "../../constants.js";
@@ -330,7 +330,7 @@ async function handleSimplexEvent(params: {
     const event = buildSimplexInboundEvent({
       context,
       route,
-      buildEnvelope: createChannelInboundEnvelopeBuilder({ cfg, route }),
+      buildEnvelope: await createChannelInboundEnvelopeBuilderAsync({ cfg, route }),
       rawBody,
       dmPeerId,
       currentMessageId,

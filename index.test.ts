@@ -273,6 +273,7 @@ function setupRegistration(
     registerGatewayAccessPolicy: () => {},
     registerDecisionProvider: () => {},
     registerStorageProvider: () => {},
+    registerAgentExecutorController: () => {},
     registerCommand: () => {},
     on: (hookName, handler) => {
       hooks.push({ events: hookName, handler });
