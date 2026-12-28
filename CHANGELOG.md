@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+Requires OpenClaw `2026.10.5` or newer.
+
+### Breaking
+
+- **Raised the minimum supported OpenClaw version to `2026.10.5`.** Inbound envelopes are now built with `createChannelInboundEnvelopeBuilderAsync`, which first shipped in OpenClaw `2026.10.5`. OpenClaw deprecated the synchronous `createChannelInboundEnvelopeBuilder` that 2.2.0 calls: it logs a `DEP_PLUGIN_SDK` warning, is supported through 2026-12-31, and is removed in the first January 2027 stable release. 2.2.0 imports it by name, so it is not expected to load once it is gone. Hosts on `2026.10.1` through `2026.10.4` should stay on 2.2.0.
+
 ## [2.2.0] - 2026-10-11
 
 Requires OpenClaw `2026.10.1` or newer.

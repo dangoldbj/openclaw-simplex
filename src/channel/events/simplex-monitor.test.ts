@@ -113,7 +113,7 @@ vi.mock("../runtime.js", () => ({
 // The real builder reads the previous turn's timestamp from the session store.
 vi.mock("openclaw/plugin-sdk/channel-inbound", async (importOriginal) => ({
   ...(await importOriginal<typeof import("openclaw/plugin-sdk/channel-inbound")>()),
-  createChannelInboundEnvelopeBuilder: () => (input: { body: string }) => input.body,
+  createChannelInboundEnvelopeBuilderAsync: async () => (input: { body: string }) => input.body,
 }));
 
 const cfg = {
