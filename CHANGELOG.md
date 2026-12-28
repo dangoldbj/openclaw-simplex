@@ -10,6 +10,10 @@ Requires OpenClaw `2026.10.5` or newer.
 
 - **Raised the minimum supported OpenClaw version to `2026.10.5`.** Inbound envelopes are now built with `createChannelInboundEnvelopeBuilderAsync`, which first shipped in OpenClaw `2026.10.5`. OpenClaw deprecated the synchronous `createChannelInboundEnvelopeBuilder` that 2.2.0 calls: it logs a `DEP_PLUGIN_SDK` warning, is supported through 2026-12-31, and is removed in the first January 2027 stable release. 2.2.0 imports it by name, so it is not expected to load once it is gone. Hosts on `2026.10.1` through `2026.10.4` should stay on 2.2.0.
 
+### Fixed
+
+- Updated `ws` to `^8.23.0` and `zod` to `4.6.6`. Both releases fix a high-severity memory-exhaustion advisory (GHSA-37g9-w4hg-h9qr, GHSA-mrhx-c7xc-m3w5) that `pnpm audit --prod` reports for 2.2.0.
+
 ## [2.2.0] - 2026-10-11
 
 Requires OpenClaw `2026.10.1` or newer.
