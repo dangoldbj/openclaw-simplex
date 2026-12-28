@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  openclaw>zod: 4.6.6
+
 importers:
 
   .:
@@ -12,11 +15,11 @@ importers:
         specifier: ^0.34.49
         version: 0.34.49
       ws:
-        specifier: ^8.21.0
-        version: 8.21.0
+        specifier: ^8.23.0
+        version: 8.23.4
       zod:
-        specifier: 4.6.5
-        version: 4.6.5
+        specifier: 4.6.6
+        version: 4.6.6
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.4.13
@@ -5840,32 +5843,20 @@ packages:
       utf-8-validate:
         optional: true
 
-  ws@8.21.0:
-    resolution: {integrity: sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==}
-    engines: {node: '>=10.0.0'}
-    peerDependencies:
-      bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
-    peerDependenciesMeta:
-      bufferutil:
-        optional: true
-      utf-8-validate:
-        optional: true
-
-  ws@8.21.3:
-    resolution: {integrity: sha512-201TZ/kPWxoPr/OKWjquZR1SWKXcvxdH+e1xrx89b3YbmzLMFCLfnaG1HFIgWzJOEWZ7MvpK++odZufgYR50Rw==}
-    engines: {node: '>=10.0.0'}
-    peerDependencies:
-      bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
-    peerDependenciesMeta:
-      bufferutil:
-        optional: true
-      utf-8-validate:
-        optional: true
-
   ws@8.22.0:
     resolution: {integrity: sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==}
+    engines: {node: '>=10.0.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: '>=5.0.2'
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
+
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -5969,20 +5960,17 @@ packages:
   zod@3.24.0:
     resolution: {integrity: sha512-Hz+wiY8yD0VLA2k/+nsg2Abez674dDGTai33SwNvMPuf9uIrBC9eFgIMQxBBbHFxVXi8W+5nX9DcAh9YNSQm/w==}
 
-  zod@4.4.3:
-    resolution: {integrity: sha512-ytENFjIJFl2UwYglde2jchW2Hwm4GJFLDiSXWdTrJQBIN9Fcyp7n4DhxJEiWNAJMV1/BqWfW/kkg71UDcHJyTQ==}
-
-  zod@4.6.5:
-    resolution: {integrity: sha512-v5l/aFXZQeai4awLbOpSoHecE9UiMrnfx75tEXLjNonXVARxQ5mOeipTjROUchszUNCqnE+hqAMujRsRHsut2Q==}
+  zod@4.6.6:
+    resolution: {integrity: sha512-4UmzQUF5fxvfcYHlbjBmejU+w+hbDnWFx4aS8kBx7nPBHcO2SqPbpAG8snbdg+Xse4pRefR98hgjFgIMCI/UhA==}
 
   zwitch@2.0.4:
     resolution: {integrity: sha512-bXE4cR/kVZhKZX/RjPEflHaKVhUVl85noU3v6b8apfQEc1x4A+zBxjZ4lN8LqGd6WZ3dl98pY4o717VFmoPp+A==}
 
 snapshots:
 
-  '@agentclientprotocol/sdk@1.7.0(zod@4.6.5)':
+  '@agentclientprotocol/sdk@1.7.0(zod@4.6.6)':
     dependencies:
-      zod: 4.6.5
+      zod: 4.6.6
 
   '@alcalzone/ansi-tokenize@0.2.5':
     dependencies:
@@ -5991,12 +5979,12 @@ snapshots:
 
   '@alloc/quick-lru@5.2.0': {}
 
-  '@anthropic-ai/sdk@0.131.0(zod@4.6.5)':
+  '@anthropic-ai/sdk@0.131.0(zod@4.6.6)':
     dependencies:
       json-schema-to-ts: 3.1.1
       standardwebhooks: 1.0.0
     optionalDependencies:
-      zod: 4.6.5
+      zod: 4.6.6
 
   '@ark/schema@0.55.0':
     dependencies:
@@ -6528,14 +6516,14 @@ snapshots:
 
   '@floating-ui/utils@0.2.11': {}
 
-  '@google/genai@2.27.0(@modelcontextprotocol/sdk@1.32.0(zod@4.6.5))':
+  '@google/genai@2.27.0(@modelcontextprotocol/sdk@1.32.0(zod@4.6.6))':
     dependencies:
       google-auth-library: 10.6.2
       p-retry: 4.6.2
       protobufjs: 7.5.6
-      ws: 8.22.0
+      ws: 8.23.4
     optionalDependencies:
-      '@modelcontextprotocol/sdk': 1.32.0(zod@4.6.5)
+      '@modelcontextprotocol/sdk': 1.32.0(zod@4.6.6)
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -6949,7 +6937,7 @@ snapshots:
       semver: 7.7.2
       unist-util-visit: 5.0.0
       yargs: 17.7.1
-      zod: 4.4.3
+      zod: 4.6.6
     optionalDependencies:
       keytar: 7.9.0
     transitivePeerDependencies:
@@ -7365,14 +7353,14 @@ snapshots:
   '@mistralai/mistralai@2.7.0':
     dependencies:
       '@opentelemetry/semantic-conventions': 1.43.0
-      ws: 8.22.0
-      zod: 4.6.5
-      zod-to-json-schema: 3.25.2(zod@4.6.5)
+      ws: 8.23.4
+      zod: 4.6.6
+      zod-to-json-schema: 3.25.2(zod@4.6.6)
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@modelcontextprotocol/sdk@1.32.0(zod@4.6.5)':
+  '@modelcontextprotocol/sdk@1.32.0(zod@4.6.6)':
     dependencies:
       '@hono/node-server': 1.19.14(hono@4.12.16)
       ajv: 8.20.0
@@ -7389,8 +7377,8 @@ snapshots:
       json-schema-typed: 8.0.2
       pkce-challenge: 5.0.1
       raw-body: 3.0.2
-      zod: 4.6.5
-      zod-to-json-schema: 3.25.2(zod@4.6.5)
+      zod: 4.6.6
+      zod-to-json-schema: 3.25.2(zod@4.6.6)
     transitivePeerDependencies:
       - supports-color
 
@@ -7415,12 +7403,12 @@ snapshots:
     dependencies:
       fast-deep-equal: 3.1.3
 
-  '@openclaw/ai@2026.10.5(@aws-sdk/credential-provider-node@3.972.47)(@modelcontextprotocol/sdk@1.32.0(zod@4.6.5))(@smithy/signature-v4@5.4.5)(undici@8.11.2)(ws@8.22.0)(zod@4.6.5)':
+  '@openclaw/ai@2026.10.5(@aws-sdk/credential-provider-node@3.972.47)(@modelcontextprotocol/sdk@1.32.0(zod@4.6.6))(@smithy/signature-v4@5.4.5)(undici@8.11.2)(ws@8.22.0)(zod@4.6.6)':
     dependencies:
-      '@anthropic-ai/sdk': 0.131.0(zod@4.6.5)
-      '@google/genai': 2.27.0(@modelcontextprotocol/sdk@1.32.0(zod@4.6.5))
+      '@anthropic-ai/sdk': 0.131.0(zod@4.6.6)
+      '@google/genai': 2.27.0(@modelcontextprotocol/sdk@1.32.0(zod@4.6.6))
       '@mistralai/mistralai': 2.7.0
-      openai: 7.27.0(@aws-sdk/credential-provider-node@3.972.47)(@smithy/signature-v4@5.4.5)(undici@8.11.2)(ws@8.22.0)(zod@4.6.5)
+      openai: 7.27.0(@aws-sdk/credential-provider-node@3.972.47)(@smithy/signature-v4@5.4.5)(undici@8.11.2)(ws@8.22.0)(zod@4.6.6)
       partial-json: 0.1.7
       typebox: 1.3.34
     transitivePeerDependencies:
@@ -10052,7 +10040,7 @@ snapshots:
       type-fest: 4.41.0
       widest-line: 5.0.0
       wrap-ansi: 9.0.2
-      ws: 8.21.0
+      ws: 8.23.4
       yoga-layout: 3.2.1
     optionalDependencies:
       '@types/react': 19.2.14
@@ -11121,7 +11109,7 @@ snapshots:
   node-edge-tts@1.2.10:
     dependencies:
       https-proxy-agent: 7.0.6
-      ws: 8.22.0
+      ws: 8.23.4
       yargs: 17.7.2
     transitivePeerDependencies:
       - bufferutil
@@ -11206,34 +11194,34 @@ snapshots:
       is-docker: 2.2.1
       is-wsl: 2.2.0
 
-  openai@7.27.0(@aws-sdk/credential-provider-node@3.972.47)(@smithy/signature-v4@5.4.5)(undici@8.11.2)(ws@8.22.0)(zod@4.6.5):
+  openai@7.27.0(@aws-sdk/credential-provider-node@3.972.47)(@smithy/signature-v4@5.4.5)(undici@8.11.2)(ws@8.22.0)(zod@4.6.6):
     optionalDependencies:
       '@aws-sdk/credential-provider-node': 3.972.47
       '@smithy/signature-v4': 5.4.5
       undici: 8.11.2
       ws: 8.22.0
-      zod: 4.6.5
+      zod: 4.6.6
 
   openapi-types@12.1.3: {}
 
   openclaw@2026.10.5(@aws-sdk/credential-provider-node@3.972.47)(@smithy/signature-v4@5.4.5):
     dependencies:
-      '@agentclientprotocol/sdk': 1.7.0(zod@4.6.5)
-      '@anthropic-ai/sdk': 0.131.0(zod@4.6.5)
+      '@agentclientprotocol/sdk': 1.7.0(zod@4.6.6)
+      '@anthropic-ai/sdk': 0.131.0(zod@4.6.6)
       '@babel/generator': 8.0.6
       '@babel/parser': 8.0.6
       '@babel/traverse': 8.0.6
       '@clack/core': 1.5.1
       '@clack/prompts': 1.8.1
       '@earendil-works/pi-tui': 1.0.0
-      '@google/genai': 2.27.0(@modelcontextprotocol/sdk@1.32.0(zod@4.6.5))
+      '@google/genai': 2.27.0(@modelcontextprotocol/sdk@1.32.0(zod@4.6.6))
       '@grammyjs/transformer-throttler': 1.2.1(grammy@1.46.0)
       '@homebridge/ciao': 1.3.12
       '@lydell/node-pty': 1.2.0-beta.15
       '@mistralai/mistralai': 2.7.0
-      '@modelcontextprotocol/sdk': 1.32.0(zod@4.6.5)
+      '@modelcontextprotocol/sdk': 1.32.0(zod@4.6.6)
       '@mozilla/readability': 0.6.0
-      '@openclaw/ai': 2026.10.5(@aws-sdk/credential-provider-node@3.972.47)(@modelcontextprotocol/sdk@1.32.0(zod@4.6.5))(@smithy/signature-v4@5.4.5)(undici@8.11.2)(ws@8.22.0)(zod@4.6.5)
+      '@openclaw/ai': 2026.10.5(@aws-sdk/credential-provider-node@3.972.47)(@modelcontextprotocol/sdk@1.32.0(zod@4.6.6))(@smithy/signature-v4@5.4.5)(undici@8.11.2)(ws@8.22.0)(zod@4.6.6)
       '@openclaw/fs-safe': 0.25.0
       '@openclaw/proxyline': 0.4.0(undici@8.11.2)
       '@silvia-odwyer/photon-node': 0.3.4
@@ -11266,7 +11254,7 @@ snapshots:
       minimatch: 10.2.6
       node-edge-tts: 1.2.10
       npm: 12.2.0
-      openai: 7.27.0(@aws-sdk/credential-provider-node@3.972.47)(@smithy/signature-v4@5.4.5)(undici@8.11.2)(ws@8.22.0)(zod@4.6.5)
+      openai: 7.27.0(@aws-sdk/credential-provider-node@3.972.47)(@smithy/signature-v4@5.4.5)(undici@8.11.2)(ws@8.22.0)(zod@4.6.6)
       p-limit: 7.3.3
       p-map: 7.0.8
       partial-json: 0.1.7
@@ -11282,7 +11270,7 @@ snapshots:
       web-tree-sitter: 0.27.0
       ws: 8.22.0
       yaml: 2.9.1
-      zod: 4.6.5
+      zod: 4.6.6
     optionalDependencies:
       '@esbuild/aix-ppc64': 0.28.2
       '@esbuild/android-arm': 0.28.2
@@ -11668,7 +11656,7 @@ snapshots:
       chromium-bidi: 0.6.2(devtools-protocol@0.0.1312386)
       debug: 4.4.3
       devtools-protocol: 0.0.1312386
-      ws: 8.21.3
+      ws: 8.23.4
     transitivePeerDependencies:
       - bare-abort-controller
       - bare-buffer
@@ -13158,11 +13146,9 @@ snapshots:
 
   ws@8.18.3: {}
 
-  ws@8.21.0: {}
-
-  ws@8.21.3: {}
-
   ws@8.22.0: {}
+
+  ws@8.23.4: {}
 
   xml-naming@0.1.0:
     optional: true
@@ -13251,9 +13237,9 @@ snapshots:
     dependencies:
       zod: 3.24.0
 
-  zod-to-json-schema@3.25.2(zod@4.6.5):
+  zod-to-json-schema@3.25.2(zod@4.6.6):
     dependencies:
-      zod: 4.6.5
+      zod: 4.6.6
 
   zod@3.21.4: {}
 
@@ -13261,8 +13247,6 @@ snapshots:
 
   zod@3.24.0: {}
 
-  zod@4.4.3: {}
-
-  zod@4.6.5: {}
+  zod@4.6.6: {}
 
   zwitch@2.0.4: {}
