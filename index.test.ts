@@ -185,7 +185,6 @@ function setupRegistration(
     registerService: () => {},
     registerGatewayDiscoveryService: () => {},
     registerCliBackend: () => {},
-    registerTextTransforms: () => {},
     registerConfigMigration: () => {},
     registerMigrationProvider: () => {},
     registerAutoEnableProbe: () => {},
@@ -202,9 +201,7 @@ function setupRegistration(
     registerInteractiveHandler: () => {},
     onConversationBindingResolved: () => {},
     registerContextEngine: () => {},
-    registerCompactionProvider: () => {},
     registerAgentHarness: () => {},
-    registerCodexAppServerExtensionFactory: () => {},
     registerAgentToolResultMiddleware: () => {},
     registerSessionExtension: () => {},
     enqueueNextTurnInjection: async (injection) => ({
@@ -217,16 +214,7 @@ function setupRegistration(
     registerControlUiDescriptor: () => {},
     registerRuntimeLifecycle: () => {},
     registerAgentEventSubscription: () => {},
-    emitAgentEvent: () => ({ emitted: false as const, reason: "mock" }),
-    setRunContext: () => false,
-    getRunContext: () => undefined,
-    clearRunContext: () => {},
     registerSessionSchedulerJob: () => undefined,
-    registerSessionAction: () => {},
-    sendSessionAttachment: async () => ({ ok: false as const, error: "mock" }),
-    scheduleSessionTurn: async () => undefined,
-    unscheduleSessionTurnsByTag: async () => ({ removed: 0, failed: 0 }),
-    registerHostedMediaResolver: () => {},
     registerNodeCliFeature: () => {},
     registerModelCatalogProvider: () => {},
     registerEmbeddingProvider: () => {},
@@ -234,6 +222,7 @@ function setupRegistration(
     session: {
       state: { registerSessionExtension: () => {} },
       workflow: {
+        steerActiveRun: async () => ({ steered: false as const, reason: "mock" }),
         enqueueNextTurnInjection: async (injection) => ({
           enqueued: false as const,
           id: "mock-injection",
@@ -267,13 +256,16 @@ function setupRegistration(
     registerMemoryCorpusSupplement: () => {},
     registerWidgetPresenter: () => {},
     registerMcpServerConnectionResolver: () => {},
-    registerBoardWidgetContentKind: () => {},
     registerSessionCatalog: () => {},
     registerWorkerProvider: () => {},
     registerGatewayAccessPolicy: () => {},
     registerDecisionProvider: () => {},
     registerStorageProvider: () => {},
-    registerAgentExecutorController: () => {},
+    registerRepositoryIntegration: () => {},
+    registerLearnContribution: () => {},
+    inlineView: () => {
+      throw new Error("inlineView is not mocked");
+    },
     registerCommand: () => {},
     on: (hookName, handler) => {
       hooks.push({ events: hookName, handler });
