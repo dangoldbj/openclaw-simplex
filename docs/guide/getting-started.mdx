@@ -7,8 +7,8 @@ This path gets you from zero to the first invited contact talking to your OpenCl
 
 ## Requirements
 
-- OpenClaw <code>2026.10.5</code> or newer
-- Node.js as required by your OpenClaw release. <code>2026.10.5</code> needs <code>&gt;=24.16.0 &lt;25</code> or <code>&gt;=26.1.0</code> — Node 22, 23 and 25 are <strong>not</strong> supported. Check with <code>npm view openclaw engines.node</code>
+- OpenClaw <code>2026.12.23</code> or newer
+- Node.js as required by your OpenClaw release. <code>2026.12.23</code> needs <code>&gt;=24.16.0 &lt;25</code> or <code>&gt;=26.1.0</code> — Node 22, 23 and 25 are <strong>not</strong> supported. Check with <code>npm view openclaw engines.node</code>
 - a <code>simplex-chat</code> CLI runtime that can expose the WebSocket API
 
 <Steps>
@@ -55,8 +55,10 @@ This path gets you from zero to the first invited contact talking to your OpenCl
     Install the plugin in OpenClaw:
 
     ```bash
-    openclaw plugins install @dangoldbj/openclaw-simplex
+    openclaw plugins install npm:@dangoldbj/openclaw-simplex
     ```
+
+    OpenClaw asks you to confirm the npm source and the plugin's capabilities. In a script, add `--force --accept-capabilities`.
 
     Enable it:
 

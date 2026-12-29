@@ -46,7 +46,7 @@ simplex-chat -p 5225 --files-folder ~/.simplex/files --temp-folder ~/.simplex/tm
 3. Install and enable the plugin:
 
 ```bash
-openclaw plugins install @dangoldbj/openclaw-simplex
+openclaw plugins install npm:@dangoldbj/openclaw-simplex
 openclaw plugins enable openclaw-simplex
 ```
 
@@ -140,8 +140,8 @@ The key runtime boundary is explicit: OpenClaw does not own or supervise the `si
 
 Requirements:
 
-- OpenClaw `2026.10.5` or newer
-- Node.js as required by your OpenClaw release. `2026.10.5` needs `>=24.16.0 <25` or `>=26.1.0` — Node 22, 23 and 25 are **not** supported. Check with `npm view openclaw engines.node`
+- OpenClaw `2026.12.23` or newer
+- Node.js as required by your OpenClaw release. `2026.12.23` needs `>=24.16.0 <25` or `>=26.1.0` — Node 22, 23 and 25 are **not** supported. Check with `npm view openclaw engines.node`
 - an external `simplex-chat` runtime reachable over WebSocket
 
 ### 1. Install SimpleX CLI (`simplex-chat`)
@@ -176,8 +176,10 @@ simplex-chat -p 5225 --files-folder ~/.simplex/files --temp-folder ~/.simplex/tm
 ### 2. Install in OpenClaw
 
 ```bash
-openclaw plugins install @dangoldbj/openclaw-simplex
+openclaw plugins install npm:@dangoldbj/openclaw-simplex
 ```
+
+OpenClaw asks you to confirm the npm source and the plugin's capabilities. In a script, add `--force --accept-capabilities`.
 
 This release no longer requires the unsafe-install override because the plugin does not spawn `simplex-chat`.
 
